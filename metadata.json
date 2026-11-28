@@ -1,0 +1,6 @@
+{
+  "name": "Buku Kunjung Yakult Lady",
+  "description": "Aplikasi web mobile Buku Kunjung Yakult Lady untuk pencatatan kunjungan, input BK, PDM, realisasi, Report KP, evaluasi harian, rute GPS, laporan, dan ekspor Excel/PDF.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
